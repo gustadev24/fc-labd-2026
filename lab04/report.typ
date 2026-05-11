@@ -125,6 +125,8 @@
 
     #image("src/ej4/a.png")
 
+    En las figuras obtenidas se observa la superposición de dos movimientos armónicos simples en direcciones perpendiculares. Cuando la relación de frecuencias ($l/n$) es un número racional, como en los casos mostrados ($1/2$, $1/3$, $2/3$, etc.), la trayectoria resultante es una curva cerrada. La forma exacta de la figura de Lissajous depende tanto de esta relación de frecuencias como de la diferencia de fase dictada por las condiciones iniciales. Al aumentar el valor de los enteros $l$ y $n$, la curva se vuelve visualmente más compleja, presentando un mayor número de intersecciones horizontales y verticales. Estas gráficas ilustran cómo sistemas físicos con oscilaciones acopladas y diferentes frecuencias pueden generar patrones periódicos altamente simétricos y estructurados en el espacio bidimensional.
+
   ]
 
   #lab-section("CONCLUSIONES")[
